@@ -1,0 +1,13 @@
+Welcome to the DXT-NUK3RZ-ID wiki!
+   ## DXT OFFICIAL ÑUKÍNG TOOL [CLICK HERE TO JOIN DXT](https://discord.gg/PUffaYEsKM)
+
+
+# HOW TO USE IT?
+**IN REPLIT FORK THIS GITHUB AND RUN IT...
+AFTER SOMETIME I'LL SEE A OPTION LIKE THIS!**
+![](https://media.discordapp.net/attachments/898498562730635294/905770421876563988/Screenshot_20211104-160850_2.webp)
+**ENTER YOUR TOKEN IN CONSOLE TO CONTINUE...**
+AFTER ENTERING TOKEN YOU'LL SEE A MANU LIKE THIS ![ ](https://media.discordapp.net/attachments/898498562730635294/905770875893207070/Screenshot_20211022-0915462.png)
+**Enter Enter the number in the menu as you wish TO Nuke**
+
+**__ALL DONE DXT NUK3R IS NOW READY TO RUN CORD__**
